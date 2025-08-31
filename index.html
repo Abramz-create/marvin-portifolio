@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvin Paul Sebudde - Electrical Linesman Portfolio</title>
+    <meta name="description" content="Professional Electrical Linesman - Electrical Installation, Maintenance & Fault Resolution Services">
+    <meta name="author" content="Marvin Paul Sebudde">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Ubuntu:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav-bar">
+        <div class="nav-container">
+            <div class="nav-logo">Portfolio</div>
+            
+            <!-- Desktop Navigation -->
+            <div class="nav-desktop">
+                <button onclick="scrollToSection('home')" class="nav-link">Home</button>
+                <button onclick="scrollToSection('about')" class="nav-link">About</button>
+                <button onclick="scrollToSection('services')" class="nav-link">Services</button>
+                <button onclick="scrollToSection('skills')" class="nav-link">Skills</button>
+                <button onclick="scrollToSection('contact')" class="nav-link">Contact</button>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="nav-mobile-toggle" onclick="toggleMobileMenu()">
+                <i data-lucide="menu" class="nav-icon" id="menu-icon"></i>
+                <i data-lucide="x" class="nav-icon hidden" id="close-icon"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div class="nav-mobile hidden" id="mobile-menu">
+            <div class="nav-mobile-container">
+                <button onclick="scrollToSection('home')" class="nav-mobile-link">Home</button>
+                <button onclick="scrollToSection('about')" class="nav-mobile-link">About</button>
+                <button onclick="scrollToSection('services')" class="nav-mobile-link">Services</button>
+                <button onclick="scrollToSection('skills')" class="nav-mobile-link">Skills</button>
+                <button onclick="scrollToSection('contact')" class="nav-mobile-link">Contact</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-background"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Marvin Paul</span>
+                    <br>
+                    <span class="hero-subtitle">Sebudde</span>
+                </h1>
+                <p class="hero-description">
+                    Experienced Electrical Linesman | Committed to Safety, Precision & Performance
+                </p>
+                <div class="hero-buttons">
+                    <button onclick="scrollToSection('contact')" class="btn-primary">
+                        Get In Touch
+                        <i data-lucide="arrow-right" class="btn-icon"></i>
+                    </button>
+                    <button onclick="scrollToSection('about')" class="btn-secondary">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title gradient-text">About Me</h2>
+            </div>
+
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="images/profile-1.jpg" 
+                         alt="Marvin Paul Sebudde" class="profile-image">
+                    <div class="image-overlay"></div>
+                </div>
+
+                <div class="about-text">
+                    <p class="about-paragraph">
+						<p>A seasoned Linesman with proven expertise in installing, maintaining,
+						and repairing electrical distribution systems. With years of hands-on
+						experience, I bring precision, reliability, and safety to every project.</p>
+
+						<p>I thrive in fast-paced environments where teamwork and accuracy are essential.
+						Whether working solo or alongside a crew, I consistently bring focus, 
+						dependability, and dedication to completing every project to the highest 
+						standard.</p>
+
+						<P>I take pride in contributing to safe, efficient, and resilient 
+						electrical infrastructure—and I’m always looking for ways to improve and 
+						grow.</P>
+
+
+                    <div class="cv-download">
+                        <button onclick="downloadCV()" class="btn-primary">
+                            <i data-lucide="download" class="btn-icon"></i>
+                            Download CV
+                        </button>
+						
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title gradient-text">What I Do</h2>
+                <p class="section-description">
+                    Professional electrical services designed for safety, reliability, and high performance.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-lucide="zap" class="icon"></i>
+                    </div>
+                    <h3 class="service-title">Installation, Maintenance & Repair</h3>
+                    <p class="service-description">
+						Safe and efficient setup, maintenance, and emergency servicing of electrical distribution systems to ensure consistent, high-performing operation.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-lucide="Wrench" class="icon"></i>
+                    </div>
+                    <h3 class="service-title">Fault Detection & Troubleshooting</h3>
+                    <p class="service-description">
+                        Quick and systematic identification of issues in power lines and equipment, restoring service rapidly with minimal downtime.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-lucide="shield-check" class="icon"></i>
+                    </div>
+                    <h3 class="service-title">Safety & Compliance</h3>
+                    <p class="service-description">
+                        Strict adherence to safety protocols, standards, and PPE use to protect people, equipment, and infrastructure on every project.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title gradient-text">Skills</h2>
+                <p class="section-description">
+                    Core competencies developed through years of professional experience and continuous learning
+                </p>
+            </div>
+
+            <div class="skills-container">
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <h3 class="skill-name">Power Systems Installation, Maintenance & Repairs</h3>
+                        <span class="skill-percentage">95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="95"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <h3 class="skill-name">Strict adherence to safety protocols, standards, and industry regulations</h3>
+                        <span class="skill-percentage">100%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="98"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <h3 class="skill-name">Team Collaboration, Strong Communication & Mentorship</h3>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="88"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title gradient-text">Contact Me</h2>
+                <p class="section-description">
+                    Ready to work together? I’m always open to discussing projects or opportunities. Reach out for professional electrical services.
+                </p>
+            </div>
+
+            <div class="contact-content">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <form id="contact-form" class="contact-form">
+                        <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Name</label>
+                                <input id="name" name="name" type="text" required class="form-input" placeholder="Your full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email</label>
+                                <input id="email" name="email" type="email" required class="form-input" placeholder="your.email@example.com">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" name="message" required rows="5" class="form-textarea" placeholder="Tell me about your electrical project or service needs..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary btn-full">
+                            Send Message
+                            <i data-lucide="arrow-right" class="btn-icon"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">
+                © 2024 Marvin Paul Sebudde. Professional Electrical Linesman.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-top" class="scroll-top hidden" onclick="scrollToTop()">
+        <i data-lucide="chevron-up" class="icon"></i>
+    </button>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden">
+        <div class="toast-content">
+            <h4 id="toast-title" class="toast-title"></h4>
+            <p id="toast-description" class="toast-description"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
